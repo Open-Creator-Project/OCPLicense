@@ -50,7 +50,7 @@ Modern digital projects—such as applications, video games, creative tools, mul
    This work is licensed under the Open Creator Public License 1.0 (OCPL-1.0).
    Copyright (c) [YEAR] [YOUR NAME]
    You may obtain a copy of the License at:
-   https://github.com
+   https://github.com/Open-Creator-Project/OCPLicense)
    ```
 
 ---
