@@ -70,8 +70,8 @@ Creative Commons licenses are not recommended for software source code and lack 
 
 ## Repository Contents
 
-* [`LICENSE.md`](https://github.com) — Official full legal text of the Open Creator Public License 1.0.
-* [`OCPL-1.0.txt`](https://github.com) — Plain-text version for automated SPDX and compliance tooling.
+* [`LICENSE.md`](LICENSE.md) — Official full legal text of the Open Creator Public License 1.0.
+* [`OCPL-1.0.txt`](OCPL-1.0.txt) — Plain-text version for automated SPDX and compliance tooling.
 
 ---
 
